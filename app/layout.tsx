@@ -31,7 +31,7 @@ export default function RootLayout({
       className={`${header.variable} ${subheader.variable} h-full antialiased`}
     >
       <LenisProvider>
-        <body className="bg-background font-subheader -mt-10">
+        <body className="bg-background font-subheader mt-10">
           <Navbar />
           {children}
           <Footer />

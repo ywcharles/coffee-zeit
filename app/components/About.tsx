@@ -7,14 +7,14 @@ const About = () => {
       id="about"
       className="min-h-screen flex flex-col items-center justify-center px-6 md:px-20 py-24"
     >
-      <div className="flex flex-col md:flex-row items-center justify-center gap-10 lg:gap-16 w-full max-w-5xl">
+      <div className="flex flex-col-reverse md:flex-row items-center justify-center gap-10 lg:gap-16 w-full max-w-5xl">
         {/* Image */}
-        <div className="relative w-full max-w-xs sm:max-w-sm md:max-w-md aspect-square shrink-0">
+        <div className="relative w-full max-w-xs md:max-w-md aspect-square shrink-0">
           <Image
             src="/exterior.jpg"
             alt="Photo of Coffee Zeit"
             fill
-            className="object-cover rounded-sm"
+            className="object-cover rounded-2xl"
           />
         </div>
 
