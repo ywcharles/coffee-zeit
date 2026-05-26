@@ -1,17 +1,16 @@
 import type { Metadata } from "next";
-import { Inter, DM_Sans } from "next/font/google";
+import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import LenisProvider from "./providers/LenisProvider";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
-const header = Inter({
+const header = Playfair_Display({
   variable: "--font-header",
   subsets: ["latin"],
-  weight: "100",
 });
 
-const subheader = DM_Sans({
+const subheader = Inter({
   variable: "--font-subheader",
   subsets: ["latin"],
 });
@@ -32,7 +31,7 @@ export default function RootLayout({
       className={`${header.variable} ${subheader.variable} h-full antialiased`}
     >
       <LenisProvider>
-        <body className="bg-background font-subheader -mt-10 px-8 md:px-16">
+        <body className="bg-background font-subheader -mt-10">
           <Navbar />
           {children}
           <Footer />

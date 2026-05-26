@@ -20,7 +20,7 @@ const Navbar = () => {
           className="font-header relative h-16 aspect-square rounded-full"
           onClick={closeMenu}
         >
-          <Image src="/logo.jpeg" fill alt="Arterial Coffee Logo" className="object-cover rounded-full"/>
+          <Image src="/logo.jpg" fill alt="Coffee Zeit Logo" className="object-cover rounded-full"/>
           
         </Link>
 

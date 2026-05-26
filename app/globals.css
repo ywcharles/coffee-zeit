@@ -2,9 +2,8 @@
 
 
 @theme inline {
-  --color-background: #FEFEFE;
-  --color-primary: #2C66CA;
-  --color-secondary: #775144;
+  --color-background: #FFFFFF;
+  --color-primary: #ADA49E;
   --font-header: var(--font-header);
   --font-subheader: var(--font-subheader);
 }
